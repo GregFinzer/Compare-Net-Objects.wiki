@@ -1,4 +1,4 @@
-_# There is a full help file.  Click on the Downloads tab and download the current distribution._
+_There is a full help file.  Click on the Downloads tab and download the current distribution._
 
 # Compare .NET Objects
 
