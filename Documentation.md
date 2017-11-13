@@ -1,4 +1,5 @@
 _There is a full help file.  Get the code and see the Compare-Net-Objects-Help directory.._
+https://github.com/GregFinzer/Compare-Net-Objects/blob/master/Compare-NET-Objects-Help/Compare-NET-Objects-Help.chm?raw=true
 
 # Compare .NET Objects
 
@@ -62,19 +63,15 @@ _There is a full help file.  Get the code and see the Compare-Net-Objects-Help d
         Console.WriteLine(result.DifferencesString)
     End If
 
-Last edited Oct 7, 2015 at 5:08 PM by gfinzer, version 9
-
-### Comments
-No comments yet.
 
 ### System Requirements
-
-
 ### For Use
 
-  * .NET Framework 3.5 or Higher
+  * .NET Framework 4.0 or Higher
   * Portable Class Library for .NET 4.0+, Silverlight 5+, Windows Phone
     8+, Windows 8+
+* .NET Standard 1.3 or higher
+
 
 
 ### For Development
