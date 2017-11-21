@@ -16,3 +16,8 @@ A:  Set Config.MaxDifferences to the maximum difference desired.  Set Config.Ign
 **Q:  What if I don't want to compare everything?**
 
 A:  Add the names of class types to the Config.ClassTypesToIgnore or add the names of members to the Config.MembersToIgnore.  If you need something more complex, you can always implement your own custom comparer.  See Custom Comparers.
+
+
+**Q:  Do we have any config exposed to ignore string cases while comparison ?**
+
+A:  No, but what you can do is add your own string comparer to the custom comparers and ignore the case.
