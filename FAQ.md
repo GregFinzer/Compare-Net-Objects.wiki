@@ -25,3 +25,11 @@ A:  No, but what you can do is add your own string comparer to the custom compar
 **Q:  I would like to know if it is possible to provide a wildcard for membernames to ignore, or if that is possible to provide a member ignore callback?**
 
 A:  Sorry no, it does not support something like that.
+
+**Q:  I am curious what license this is offered under. Is it commercial or completely open-sourced?**
+
+A:  See https://github.com/GregFinzer/Compare-Net-Objects/wiki/Licensing
+
+**Q:  How to create/install a Custom Comparer?**
+
+A:  See the help topic Custom Comparer in the Help File:  https://github.com/GregFinzer/Compare-Net-Objects/blob/master/Compare-NET-Objects-Help/Compare-NET-Objects-Help.chm?raw=true
