@@ -33,3 +33,7 @@ A:  See https://github.com/GregFinzer/Compare-Net-Objects/wiki/Licensing
 **Q:  How to create/install a Custom Comparer?**
 
 A:  See the help topic Custom Comparer in the Help File:  https://github.com/GregFinzer/Compare-Net-Objects/blob/master/Compare-NET-Objects-Help/Compare-NET-Objects-Help.chm?raw=true
+
+Q:  The collection matching spec is not matching an inner child.  How can this work?
+
+A:  The collection matching spec only matches the id on the list, not in a child.  See:  https://github.com/GregFinzer/Compare-Net-Objects/issues/68
