@@ -22,7 +22,7 @@ https://github.com/GregFinzer/Compare-Net-Objects/blob/master/Compare-NET-Object
 
  
 *C# Example*
-
+```csharp
     //This is the comparison class
     CompareLogic compareLogic = new CompareLogic();
 
@@ -40,10 +40,10 @@ https://github.com/GregFinzer/Compare-Net-Objects/blob/master/Compare-NET-Object
     //These will be different, write out the differences
     if (!result.AreEqual)
         Console.WriteLine(result.DifferencesString);
- 
+```
 
 *VB.NET Example*
-
+```vbnet
     'This is the comparison class
     Dim compareLogic As New CompareLogic()
 
@@ -62,7 +62,7 @@ https://github.com/GregFinzer/Compare-Net-Objects/blob/master/Compare-NET-Object
     If not result.AreEqual Then
         Console.WriteLine(result.DifferencesString)
     End If
-
+```
 
 ### System Requirements
 ### For Use
