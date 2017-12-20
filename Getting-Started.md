@@ -51,7 +51,7 @@
 
     Dim result As ComparisonResult = compareLogic.Compare(person1, person2)
 
-    These will be different, write out the differences
+    'These will be different, write out the differences
     If not result.AreEqual Then
         Console.WriteLine(result.DifferencesString)
     End If
