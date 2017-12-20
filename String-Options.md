@@ -9,5 +9,5 @@ If true, string.empty and null will be treated as equal. The default is false.
 
 ```csharp
 CompareLogic compare = new CompareLogic();
-compare.Config.TreatStringEmptyAndNullTheSame
+compare.Config.TreatStringEmptyAndNullTheSame = false;
 ```
