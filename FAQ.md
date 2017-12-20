@@ -20,11 +20,11 @@ A:  Add the names of class types to the Config.ClassTypesToIgnore or add the nam
 
 **Q:  Do we have any config exposed to ignore string cases while comparison ?**
 
-A:  No, but what you can do is add your own string comparer to the custom comparers and ignore the case.
+A:  Yes.  Set Config.CaseSensitive = false.
 
 **Q:  I would like to know if it is possible to provide a wildcard for membernames to ignore, or if that is possible to provide a member ignore callback?**
 
-A:  Sorry no, it does not support something like that.
+A:  Yes.  Specify the * for the wildcard.
 
 **Q:  I am curious what license this is offered under. Is it commercial or completely open-sourced?**
 
