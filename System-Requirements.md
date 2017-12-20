@@ -6,3 +6,5 @@
 # For Development
 * Visual Studio 2017 and higher 
 * NUnit 2.4 and higher
+* Pizza
+* Mountain Dew
