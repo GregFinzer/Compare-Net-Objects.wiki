@@ -1,6 +1,6 @@
 *Important*
 
-  * By default for performance reasons, Compare .NET Objects only
+  * By default for performance reasons :fast_forward: Compare .NET Objects only
     detects the first difference.  To capture all differences set
     Config.MaxDifferences to the maximum differences desired.
   * After the comparison, the differences are in the Differences list or
