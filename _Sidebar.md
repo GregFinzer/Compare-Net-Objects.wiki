@@ -5,6 +5,16 @@
 * [FAQ](https://github.com/GregFinzer/Compare-Net-Objects/wiki/FAQ)
 * [Licensing](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Licensing)
 
+**Usage**
+* [Configuration](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Configuration)
+* [Class Type Options](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Class-Type-Options)
+* [Comparing Different Types](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Comparing-Different-Types)
+* [Comparing Lists of Different Lengths](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Comparing-Lists-of-Different-Lengths)
+* [Date Options](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Date-Options)
+* [Ignoring Members](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Ignoring-Members)
+* [Ignoring Types](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Ignoring-Types)
+* [String Options](https://github.com/GregFinzer/Compare-Net-Objects/wiki/String-Options)
+
 **Reports**
 * [Beyond Compare Report](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Beyond-Compare-Report)
 * [CSV Report](https://github.com/GregFinzer/Compare-Net-Objects/wiki/CSV-Report)
