@@ -4,3 +4,5 @@
 * [Uses](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Uses)
 * [FAQ](https://github.com/GregFinzer/Compare-Net-Objects/wiki/FAQ)
 * [Licensing](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Licensing)
+
+**Reports**
