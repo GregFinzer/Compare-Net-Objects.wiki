@@ -10,6 +10,7 @@
 * [Class Type Options](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Class-Type-Options)
 * [Comparing Different Types](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Comparing-Different-Types)
 * [Comparing Lists of Different Lengths](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Comparing-Lists-of-Different-Lengths)
+* [Custom Comparers](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Custom-Comparers)
 * [Date Options](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Date-Options)
 * [Ignoring Members](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Ignoring-Members)
 * [Ignoring Types](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Ignoring-Types)
