@@ -15,6 +15,7 @@
 * [Ignoring Members](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Ignoring-Members)
 * [Ignoring Types](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Ignoring-Types)
 * [String Options](https://github.com/GregFinzer/Compare-Net-Objects/wiki/String-Options)
+* [Test Extensions](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Test-Extensions)
 
 **Reports**
 * [Beyond Compare Report](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Beyond-Compare-Report)
