@@ -1,6 +1,6 @@
 # What can I use this thing for?
 
-* Tests
+* Automated Testing with MSTest, NUnit, XUnit, etc.
 * Verify ORM Mappings
 * Get a list of changes and log it to the database
 * Determine if an object is dirty
