@@ -1,4 +1,4 @@
-*Important*
+# Important
 
   * By default for performance reasons :fast_forward: Compare .NET Objects only
     detects the first difference.  To capture all differences set
@@ -13,8 +13,22 @@
   * By default an exception is thrown when class types are different. 
     To ignore object types, set Config.IgnoreObjectTypes to true 
 
- 
-*C# Example*
+ # Installation
+[![NuGet](http://img.shields.io/nuget/v/CompareNETObjects.svg)](https://www.nuget.org/packages/CompareNETObjects/)
+
+http://www.nuget.org/packages/CompareNETObjects
+
+## Install with NuGet Package Manager Console
+```
+Install-Package CompareNETObjects
+```
+
+## Install with .NET CLI
+```
+dotnet add package CompareNETObjects
+```
+
+# C# Example
 ```csharp
     //This is the comparison class
     CompareLogic compareLogic = new CompareLogic();
@@ -35,7 +49,7 @@
         Console.WriteLine(result.DifferencesString);
 ```
 
-*VB.NET Example*
+# VB.NET Example
 ```vbnet
     'This is the comparison class
     Dim compareLogic As New CompareLogic()
