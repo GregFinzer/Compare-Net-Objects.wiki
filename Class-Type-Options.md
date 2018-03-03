@@ -4,7 +4,7 @@ _Example_
 
 ```csharp
 CompareLogic compare = new CompareLogic();
-compare.Comfig.ComparePrivateProperties = true;
+compare.Config.ComparePrivateProperties = true;
 ```
 
 _Lists_
