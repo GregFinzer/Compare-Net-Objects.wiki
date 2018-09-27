@@ -1,7 +1,7 @@
 # For Use In Your Project
-* .NET Framework 4.0 and higher 
-* Portable Class Library Version can be used with .NET 4.0+, Silverlight 5+, Windows Phone 8+, Windows RT 8+ 
-* DotNetCore 1.3 or higher
+* Compatible with .NET Framework 4.0 and higher.  
+* .NET Standard 1.3 Build Compatible with .NET Core 1.0, Mono 4.6, Xamarin.iOS 10.0, Xamarin.Mac 3.0, Xamarin.Android 7.0, Universal Windows Platform 10.0
+* .NET Standard 2.0 Build Compatible with .NET Core 2.0, Mono 5.4, Xamarin.iOS 10.14, Xamarin.Mac 3.8, Xamarin.Android 8.0, Universal Windows Platform 10.0.16299
 
 # Running the Source Code of Compare .NET Objects
 * Visual Studio 2017 and higher 
