@@ -17,3 +17,23 @@ _Ignore with a Wildcard_
 CompareLogic compare = new CompareLogic();
 compare.Config.MembersToIgnore.Add("*Id");
 ```
+
+_Ignore with an Attribute_
+```csharp
+[AttributeUsage(AttributeTargets.Property)]
+public sealed class CompareIgnoreAttribute : Attribute
+{
+}
+
+public class Shipment
+{
+	public long IdentCode { get; set; }
+	public String Customer { get; set; }
+	
+	[CompareIgnore]
+	public DateTime InsertDate { get; set; }
+}
+
+CompareLogic compare = new CompareLogic();
+compare.Config.AttributesToIgnore.Add(typeof(CompareIgnoreAttribute));
+```
