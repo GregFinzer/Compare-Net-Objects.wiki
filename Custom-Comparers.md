@@ -3,57 +3,51 @@ To add a custom comparer, implement BaseTypeComparer and add to the Config.Custo
 _Example_
 
 ```csharp
-public class MyCustomComparer : BaseTypeComparer
-{
- public MyCustomComparer(RootComparer rootComparer) : base(rootComparer)
- {
- }
-
- public override bool IsTypeMatch(Type type1, Type type2)
- {
-  return type1 == typeof (SpecificTenant);
- }
-
- public override void CompareType(ComparisonResult result, object object1, object object2, string breadCrumb)
- {
-  var st1 = (SpecificTenant)object1;
-  var st2 = (SpecificTenant)object2;
-
-  if (st1.Name != st2.Name || st1.Amount > 100 || st2.Amount < 100)
-  {
-   Difference difference = new Difference
+    public class MyCustomComparer : BaseTypeComparer
     {
-     PropertyName = breadCrumb,
-     Object1Value = object1.ToString(),
-     Object2Value = object2.ToString()
-    };
+        public MyCustomComparer(RootComparer rootComparer) : base(rootComparer)
+        {
+        }
 
-   result.Differences.Add(difference);
-  }
- }
-}
+        public override bool IsTypeMatch(Type type1, Type type2)
+        {
+            return type1 == typeof (SpecificTenant);
+        }
+
+        public override void CompareType(CompareParms parms)
+        {
+            var st1 = (SpecificTenant)parms.Object1;
+            var st2 = (SpecificTenant)parms.Object2;
+
+            if (st1.Name != st2.Name || st1.Amount > 100 || st2.Amount < 100)
+            {
+                AddDifference(parms);
+            }
+        }
+    }
 ```
 
 _Usage_
 
 ```csharp
-SpecificTenant tenant1 = new SpecificTenant();
-tenant1.Name = "wire";
-tenant1.Amount = 37;
+            CompareLogic compareLogic = new CompareLogic();
 
-SpecificTenant tenant2 = new SpecificTenant();
-tenant2.Name = "wire";
-tenant2.Amount = 155;
+            SpecificTenant tenant1 = new SpecificTenant();
+            tenant1.Name = "wire";
+            tenant1.Amount = 37;
 
-//No Custom Comparer
-CompareLogic compareLogic = new CompareLogic();
-Assert.IsFalse(compareLogic.Compare(tenant1, tenant2).AreEqual);
+            SpecificTenant tenant2 = new SpecificTenant();
+            tenant2.Name = "wire";
+            tenant2.Amount = 155;            
 
-//specify custom selector
-compareLogic.Config.CustomComparers.Add(new MyCustomComparer(RootComparerFactory.GetRootComparer()));
+            //No Custom Comparer
+            Assert.IsFalse(compareLogic.Compare(tenant1, tenant2).AreEqual);
 
-Assert.IsTrue(compareLogic.Compare(tenant1, tenant2).AreEqual);
+            //specify custom selector
+            compareLogic.Config.CustomComparers.Add(new MyCustomComparer(RootComparerFactory.GetRootComparer()));
 
-tenant2.Amount = 42;
-Assert.IsFalse(compareLogic.Compare(tenant1, tenant2).AreEqual);
+            Assert.IsTrue(compareLogic.Compare(tenant1, tenant2).AreEqual);
+
+            tenant2.Amount = 42;
+            Assert.IsFalse(compareLogic.Compare(tenant1, tenant2).AreEqual);
 ```
