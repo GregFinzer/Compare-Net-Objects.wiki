@@ -1,5 +1,11 @@
 Compare .NET Objects has the ability to ignore Properties and Fields of classes in these ways.
 
+_Ignore By Expression_
+```csharp
+CompareLogic compare = new CompareLogic();
+compare.Config.IgnoreProperty<Person>(x => x.Name);
+```
+
 _Ignore By the ClassName.MemberName_
 ```csharp
 CompareLogic compare = new CompareLogic();
