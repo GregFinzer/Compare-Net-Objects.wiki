@@ -43,3 +43,18 @@ public class Shipment
 CompareLogic compare = new CompareLogic();
 compare.Config.AttributesToIgnore.Add(typeof(CompareIgnoreAttribute));
 ```
+
+_Compare Only Properties with an Attribute_
+```csharp
+public class Movie 
+{
+	[Compare]
+	public string Name { get; set; }
+
+	public decimal PaymentForTomCruise { get; set; }
+}
+
+CompareLogic compare = new CompareLogic();
+compare.Config.RequiredAttributesToCompare.Add(typeof(CompareAttribute));
+```
+
