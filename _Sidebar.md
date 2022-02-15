@@ -18,6 +18,7 @@
 * [Test Extensions](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Test-Extensions)
 
 **Reports**
+* [Output to JSON](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Output-to-JSON)
 * [Beyond Compare Report](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Beyond-Compare-Report)
 * [CSV Report](https://github.com/GregFinzer/Compare-Net-Objects/wiki/CSV-Report)
 * [HTML Report](https://github.com/GregFinzer/Compare-Net-Objects/wiki/HTML-Report)
