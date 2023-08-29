@@ -10,3 +10,6 @@ var spec = new Dictionary<Type, IEnumerable<string>>();
 spec.Add(typeof(Customer), new string[] { "CustomerId" });
 logic.Config.CollectionMatchingSpec = spec;
 ```
+
+Note:
+It can use derived types.  See this example:  https://github.com/GregFinzer/Compare-Net-Objects/issues/280
