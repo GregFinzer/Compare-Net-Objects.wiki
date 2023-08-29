@@ -14,6 +14,7 @@
 * [Date Options](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Date-Options)
 * [Ignoring Members](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Ignoring-Members)
 * [Ignoring Types](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Ignoring-Types)
+* [Overriding Equals](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Overriding-Equals)
 * [String Options](https://github.com/GregFinzer/Compare-Net-Objects/wiki/String-Options)
 * [Test Extensions](https://github.com/GregFinzer/Compare-Net-Objects/wiki/Test-Extensions)
 
