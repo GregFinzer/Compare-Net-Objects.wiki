@@ -1,6 +1,6 @@
 If you are going to have a base object and overriding equals you can easily create a stack overflow exception if you forget to set the _Config.UseHashCodeIdentifier = true_
 
-`
+```csharp
 public class MyLovelyBaseClass
 {
 	public override bool Equals(object? obj)
@@ -24,4 +24,4 @@ public class MyLovelyBaseClass
 		return result.AreEqual;
 	}
 }
-`
+```
