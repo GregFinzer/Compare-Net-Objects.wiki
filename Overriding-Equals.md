@@ -1,6 +1,7 @@
 If you are going to have a base object and overriding equals you can easily create a stack overflow exception if you forget to set the _Config.UseHashCodeIdentifier = true_
 
-`public class MyLovelyBaseClass
+`
+public class MyLovelyBaseClass
 {
 	public override bool Equals(object? obj)
 	{
@@ -22,4 +23,5 @@ If you are going to have a base object and overriding equals you can easily crea
 		ComparisonResult result = compareLogic.Compare(object1, object2);
 		return result.AreEqual;
 	}
-}`
+}
+`
