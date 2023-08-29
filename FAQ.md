@@ -37,3 +37,7 @@ A:  See the help topic Custom Comparer in the Help File:  https://github.com/Gre
 **Q:  The collection matching spec is not matching an inner child.  How can this work?**
 
 A:  The collection matching spec only matches the id on the list, not in a child.  See:  https://github.com/GregFinzer/Compare-Net-Objects/issues/68
+
+**Q:  I am overriding equals using Compare .NET Objects and I am getting a stack overflow exception.  When can you fix this?**
+
+A:  Compare .NET Objects uses a reference equals to keep track of parent and child objects.  To use the hashcode instead, set the Config.UseHashCodeIdentifier = true.  See:  https://github.com/GregFinzer/Compare-Net-Objects/wiki/Overriding-Equals
